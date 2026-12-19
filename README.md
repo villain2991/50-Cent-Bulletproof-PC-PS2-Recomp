@@ -1,94 +1,97 @@
-# Bulletproof PC (50 Cent: Bulletproof, PS2) - launcher
+#🎮 Bulletproof PC (50 Cent: Bulletproof, PS2)
+A Windows launcher that recompiles your own copy of *50 Cent: Bulletproof* (PlayStation 2) into a native PC program.
 
-A small Windows launcher that builds your own copy of the PS2 game into a PC program, using
-[ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) (MIT).
+Built on [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) (MIT), featuring 1:1 direct mouse camera controls, mouse wheel weapon cycling, widescreen support, and a 60 FPS mode.
 
-## Use
-1. Extract this folder to a short path, e.g. `C:\Bulletproof`.
+##🖼️ About
+Bulletproof PC is a fan-made Windows launcher designed to make building and playing the PS2 version of *50 Cent: Bulletproof* natively on PC simple and accessible.
+
+Instead of traditional emulation, the launcher uses static recompilation to translate the PS2's main processor code directly into C++ and compile it into a standalone Windows executable. It includes custom game-specific enhancements such as direct mouse aiming, PC-tailored save prompts, and custom controls.
+
+##✨ Features
+🖱️ **1:1 Direct Mouse Camera** – Turns and tilts the camera directly by modifying the game's own camera angles for authentic PC shooter aiming (toggleable in the F1 menu).
+🎯 **Mouse Wheel Weapon Cycling** – Scroll the mouse wheel to open, cycle, and select from the weapon inventory smoothly, with customizable timings in `keys.ini`.
+🎞️ **60 FPS & Widescreen** – Built-in 60 FPS and 16:9 widescreen support for the US release, using shared memory card saves across all build configurations.
+⌨️ **Full Key & Mouse Customization** – Rebind keys, adjust mouse sensitivity and dead zones, invert axes, and toggle cursor behavior (`auto`, `show`, `hide`) via the launcher or the live F1 in-game menu.
+⚙️ **Launcher Settings & Optimization** – Configure picture looks, resolution, graphics APIs (Direct3D 12 / Vulkan), save wording (`pc_text`), and run post-play optimizations.
+💾 **Quick Saves & Memory Cards** – Instant quick save/load (`F5` / `F8`) alongside standard memory card saves.
+
+##🛠️ Getting Started
+1. Download or extract this folder to a short path (e.g., `C:\Bulletproof`).
 2. Double-click `Launcher.bat`.
-3. **Load .iso** (US `SLUS-21315` or Europe `SLES-53734`), or drag it onto the window.
-4. **Build**. The first time needs internet (about 312 MB of tools plus the recompiler) and takes a while.
-5. **Play**. F5 / F8 quick save and load.
+3. Click **Load .iso** (supports US `SLUS-21315` or Europe `SLES-53734`), or drag and drop the `.iso` onto the window.
+4. Click **Build**. *(Note: The first build requires an internet connection to automatically download ~312 MB of build tools and the recompiler, and will take several minutes.)*
+5. Click **Play** once the build finishes.
 
-## Controls
-Press **Controls...** to change keys, mouse speed, dead zone and to invert either mouse direction.
-Changes apply when you click back into the game. F1 in the game opens the recompiler's menu.
+**Requirements:**
+* Windows (with Direct3D 12 or Vulkan support)
+* Internet connection on first build
+* Your own legal dump of *50 Cent: Bulletproof* (PS2 `.iso`)
 
-### Default keys (from the game's manual)
-| Action | PS2 button | Key |
+##🎮 Default Controls
+Press **Controls...** in the launcher or **F1 -> Show keys** in-game to view and customize bindings.
+
+| Action | PS2 Button | Default Key |
 |---|---|---|
-| Move | left stick | W A S D |
-| Camera / manual aim | right stick | mouse (turns the camera directly) |
-| Fire weapons | R1 | Left Mouse |
-| Jump | Cross | Space |
-| Crouch | L1 | Left Ctrl, C, Mouse X1 |
-| Hostage, execute, grab mobile cover | Circle | F |
-| Action, reload, counter-kill, take cover, swap weapon, steal | Square | E, R |
-| Evade, dive, dual-wield, interrogate | Triangle | Left Shift, Mouse X2 |
-| Heal (needs Painkiller Pills) | L2 | H |
-| Weapon inventory (hold, cycle, release) | R2 | Q, Middle Mouse; the mouse wheel cycles the weapons |
-| Center the camera | L3 + R3 | V |
-| Pause, G-Unit Mobile | Start | Esc, P |
-| Name of the music track | Select | Tab |
-| Change music track | D-pad left, right | Left, Right arrow |
+| Move | Left Stick | `W` `A` `S` `D` |
+| Camera / Manual Aim | Right Stick | Mouse (1:1 direct camera) |
+| Fire Weapons | R1 | `Left Mouse` |
+| Jump | Cross | `Space` |
+| Crouch | L1 | `Left Ctrl`, `C`, `Mouse X1` |
+| Hostage, Execute, Grab Mobile Cover | Circle | `F` |
+| Action, Reload, Counter-Kill, Take Cover, Swap, Steal | Square | `E`, `R` |
+| Evade, Dive, Dual-Wield, Interrogate | Triangle | `Left Shift`, `Mouse X2` |
+| Heal (requires Painkiller Pills) | L2 | `H` |
+| Weapon Inventory (Hold, Cycle, Release) | R2 | `Q`, `Middle Mouse`, `Mouse Wheel` |
+| Center Camera | L3 + R3 | `V` |
+| Pause, G-Unit Mobile | Start | `Esc`, `P` |
+| Name of Music Track | Select | `Tab` |
+| Change Music Track | D-Pad Left / Right | `Left` / `Right Arrow` |
+| Recompiler Menu / Quick Save / Quick Load / Full Screen | — | `F1` / `F5` / `F8` / `F11` |
 
-F1 -> **Show keys** lists the same in the game. The mouse wheel weapon switch (`weapon_wheel`, `wheel_open`, `wheel_push`,
-`wheel_gap`, `wheel_close` in keys.ini) holds R2 and nudges the left stick once per notch; if one notch closes the menu, raise
-`wheel_open`; if a long spin runs too fast, raise `wheel_gap`.
+##⚠️ Important Notes & Troubleshooting
+* **Legal:** No game files are included. Use a disc image from a copy you own, and **do not share** the compiled program, as it contains translated game code.
+* **Compatibility Status:** *50 Cent: Bulletproof* is not yet on the upstream recompiler's official tested list, so crashes, black screens, or audio/visual glitches may occur. The US disc builds successfully on Windows; European (`PAL`) gameplay is unconfirmed.
+* **Regional Differences:** The European (`PAL`) disc runs at 50 Hz maximum; the **60 FPS** and **Widescreen** options apply to the US disc only.
+* **Performance & Lag:** If gameplay or audio slows down in busy scenes, try switching to **30 FPS**, changing the **Graphics** API option, lowering resolution to **1x** in the `F1` menu, or closing the game and clicking **Optimize** after playing through a fight.
+* **Windowed Mouse Camera:** In windowed mode, the free cursor stops at the window edges during camera turns; press **F11** for full screen if you need uninterrupted 360° turning.
+* **Weapon Wheel Tuning:** In `keys.ini`, raise `wheel_open` if a single scroll notch closes the inventory immediately, or raise `wheel_gap` if fast scrolling moves too quickly.
+* **Logs:** Use the **Logs** button in the launcher to find `build.log`, `build-errors.log`, or in-game logs located in `engine\games\<name>\logs`.
 
-## Picture
-- **Widescreen** (US): 16:9, from PCSX2's patch. Built into the game, so each setting is built once.
-- **Full screen**: or press F11 in the game.
+##📌 Project Information
 
-## Frame rate and lag
-- US disc: choose **60 FPS** or **30 FPS**. Memory card saves are shared by all versions.
-- If the game and sound slow down in busy scenes, your PC is not keeping up. Try, one at a time: 30 FPS;
-  the other **Graphics** option; resolution 1x (F1 menu); **Optimize** after playing a fight (close the game first).
-- **Logs** opens the folder to send from when something is wrong.
-- Europe disc: PAL, 50 Hz at most; the 60 FPS and widescreen options are US only.
+| | |
+|---|---|
+| **Game** | *50 Cent: Bulletproof* |
+| **Platform** | PlayStation 2 (recompiled to Windows) |
+| **Supported Discs** | US (`SLUS-21315`), Europe (`SLES-53734`) |
+| **Current Version** | 0.9.2 |
+| **Core Engine** | [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) (MIT) |
 
-## Camera
-The mouse turns and tilts the camera directly (v0.6: it changes the game's own camera angles, so it follows the mouse 1:1 like a
-PC shooter). F1 has *Mouse camera (direct)* on/off, *Mouse speed*, dead zone and both inverts. With the camera switched off the
-mouse acts as the right stick again.
+##🚀 Planned / Upcoming
+* Easing fix after jumps.
+* Updated in-game controls list.
+* Integrated PC settings directly inside the in-game pause menu.
 
-## Status
-- The game is not in the recompiler's list of tried games, so it may crash,
-  show a black screen or have graphics and sound faults.
-- The US disc has built successfully on Windows; gameplay is not confirmed yet.
-- If it fails, keep `build.log` and `build-errors.log`. In-game problems are logged in `engine\games\<name>\logs`.
+##📜 Version History
+* **0.9.2**: Added **Settings** button in the launcher (picture look, resolution, text/menus, mouse pointer, weapon wheel, mouse camera, save wording; condensed Controls and Optimize). Added `cursor = auto / show / hide` in `keys.ini`. Fixed walk keys scrolling the weapon wheel and shortened inventory close delay (`wheel_close` reduced from `700` to `450`). *(Requires Build)*
+* **0.9.1**: Fixed the game window icon so the custom icon replaces the default recompiler crab icon during builds.
+* **0.9**: Updated memory card prompts to reference PC save data (toggleable via `pc_text = off` in `keys.ini`). Kept cursor free in windowed mode and captured/hidden only in full screen (`F11`). *(Requires Build)*
+* **0.8.1**: Updated launcher icon and logo.
+* **0.8**: Improved weapon wheel stability and pacing (`wheel_open`, `wheel_push`, `wheel_gap`, `wheel_close` in `keys.ini`, live-reloaded on window focus).
+* **0.7**: Matched default key layout to the PS2 manual, added action names to the `F1` menu, and introduced mouse wheel weapon cycling.
+* **0.6**: Implemented 1:1 direct mouse camera controls, `F1` toggle, and updated mouse speed scaling. *(Requires Build)*
+* **0.5**: Renamed to *Bulletproof PC*, added logo/icon/shortcut, **Move .iso** button, live `F1` mouse/invert settings, focus cursor capture, and fixed `Logs`/`keys.ini` folder paths for 30 FPS and widescreen builds. *(Requires Build)*
+* **0.4**: Added widescreen patch support, full screen toggle, graphics API selector, and **Logs** button.
+* **0.3.1**: Fixed startup crash in v0.3 and added `launcher-error.log`.
+* **0.3**: Added 30/60 FPS toggle, **Controls** window, **Optimize** button, and disabled the upstream *God of War* roll shortcut.
+* **0.2**: Fixed output directory bug (`games\PUBLIC`) and added version number to the window title.
+* **0.1**: Initial release with `.iso` loading, building, launching, US 60 FPS patch, and basic mouse aiming.
 
-## Legal
-No game files are included. Use a dump of a disc you own, and do not share the built program:
-it contains translated game code.
+##💜 Credits & Acknowledgements
+* Built on [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) by **exoteric33** (based on [ps2-web-recomp](https://github.com) by **Samir Nuri**, MIT License).
+* Widescreen patches sourced from the PCSX2 community.
 
-## Versions
-- **0.9.2**: **Settings** button in the launcher (picture look, resolution, text and menus, mouse pointer, weapon wheel, mouse camera, save
-  wording; Controls and Optimize are smaller). New `cursor = auto / show / hide` in keys.ini: auto = the pointer is free in a window and held
-  in full screen, show = always free, hide = always held and hidden. Weapon wheel: the walk keys no longer keep the inventory scrolling, and
-  the inventory stays open for a shorter time after the last notch (`wheel_close` 450, was 700; the game is paused while it is open). Needs a Build.
-- **0.9.1**: the game window's own icon (the recompiler's crab was still showing): the build now replaces the old icon resource.
-- **0.9**: the memory card messages talk about save data and the PC ("Checking save data in PC SAVE slot 1. Do not close the game or turn
-  off the PC."); `pc_text = off` in keys.ini brings the console wording back. In a window the mouse pointer is free (it can leave the window
-  and reach the title bar); only in full screen (F11) the game holds and hides it. Needs a Build (game code changed). Known limit: in a
-  window the mouse camera follows the pointer only inside the window and stops at its edge; use full screen for long turns.
-- **0.8.1**: new icon and logo. (Launcher only: no Build needed. The icon of the game's own window changes at the next Build.)
-- **0.8**: weapon wheel slower and steadier: waits longer for the inventory to open (a single notch now makes a step instead of
-  closing it), paces long spins, keeps the inventory open while you keep turning; timings are `wheel_open`, `wheel_push`, `wheel_gap`,
-  `wheel_close` in keys.ini (the game reads the file again when you click back into its window, no rebuild needed).
-- **0.7**: key layout follows the game's manual (fire R1, crouch L1, weapon inventory R2, heal L2 ...); put in once for existing
-  installs, mouse settings kept; F1 key list and *Change keys* use the game's action names; **mouse wheel cycles the weapons**.
-- **0.6**: direct mouse camera (tilt and turn written straight to the game's camera angles, tilt limited to the game's own
-  range); F1 menu entry *Mouse camera (direct)*; mouse speed now means 0.0008 rad per count x speed. Changes the game's code,
-  so every build is made again once (press Build). Not yet done: easing fix after jumps, in-game controls list, PC settings in the pause menu.
-- **0.5**: renamed Bulletproof PC; logo and icon (plus a `Bulletproof PC.lnk` shortcut with the icon); **Move .iso** button;
-  fixed Logs and keys.ini being looked for in the wrong folder (the mouse and invert settings of the 30 FPS and
-  widescreen builds never reached the game); F1 menu now has mouse speed, dead zone and both inverts, live;
-  quicker mouse response; hides the pointer again when the window regains focus; key card no longer uses God of War wording.
-  Changes the game's own code, so every build is made again once (press Build).
-- **0.4**: widescreen, full screen, graphics API choice, Logs button.
-- **0.3.1**: fixed v0.3 not opening. Startup errors now show a message and are saved to `launcher-error.log`.
-- **0.3**: 30/60 FPS choice, Controls window (keys, mouse speed, invert), Optimize button; turned off the
   recompiler's God of War roll shortcut, which pushed the camera stick.
 - **0.2**: fixed the game being built into the wrong folder (`games\PUBLIC`), which showed as a failed build.
   Version number added to the window title.
