@@ -1,14 +1,14 @@
-🎮 Bulletproof PC (50 Cent: Bulletproof, PS2)
+# 🎮 Bulletproof PC (50 Cent: Bulletproof, PS2)
 A Windows launcher that recompiles your own copy of *50 Cent: Bulletproof* (PlayStation 2) into a native PC program.
 
 Built on [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) (MIT), featuring 1:1 direct mouse camera controls, mouse wheel weapon cycling, widescreen support, and a 60 FPS mode.
 
-🖼️ About
+## 🖼️ About
 Bulletproof PC is a fan-made Windows launcher designed to make building and playing the PS2 version of *50 Cent: Bulletproof* natively on PC simple and accessible.
 
 Instead of traditional emulation, the launcher uses static recompilation to translate the PS2's main processor code directly into C++ and compile it into a standalone Windows executable. It includes custom game-specific enhancements such as direct mouse aiming, PC-tailored save prompts, and custom controls.
 
-✨ Features
+## ✨ Features
 🖱️ **1:1 Direct Mouse Camera** – Turns and tilts the camera directly by modifying the game's own camera angles for authentic PC shooter aiming (toggleable in the F1 menu).
 🎯 **Mouse Wheel Weapon Cycling** – Scroll the mouse wheel to open, cycle, and select from the weapon inventory smoothly, with customizable timings in `keys.ini`.
 🎞️ **60 FPS & Widescreen** – Built-in 60 FPS and 16:9 widescreen support for the US release, using shared memory card saves across all build configurations.
@@ -16,7 +16,7 @@ Instead of traditional emulation, the launcher uses static recompilation to tran
 ⚙️ **Launcher Settings & Optimization** – Configure picture looks, resolution, graphics APIs (Direct3D 12 / Vulkan), save wording (`pc_text`), and run post-play optimizations.
 💾 **Quick Saves & Memory Cards** – Instant quick save/load (`F5` / `F8`) alongside standard memory card saves.
 
-🛠️ Getting Started
+## 🛠️ Getting Started
 1. Download or extract this folder to a short path (e.g., `C:\Bulletproof`).
 2. Double-click `Launcher.bat`.
 3. Click **Load .iso** (supports US `SLUS-21315` or Europe `SLES-53734`), or drag and drop the `.iso` onto the window.
@@ -28,7 +28,7 @@ Instead of traditional emulation, the launcher uses static recompilation to tran
 * Internet connection on first build
 * Your own legal dump of *50 Cent: Bulletproof* (PS2 `.iso`)
 
-🎮 Default Controls
+## 🎮 Default Controls
 Press **Controls...** in the launcher or **F1 -> Show keys** in-game to view and customize bindings.
 
 | Action | PS2 Button | Default Key |
@@ -49,7 +49,7 @@ Press **Controls...** in the launcher or **F1 -> Show keys** in-game to view and
 | Change Music Track | D-Pad Left / Right | `Left` / `Right Arrow` |
 | Recompiler Menu / Quick Save / Quick Load / Full Screen | — | `F1` / `F5` / `F8` / `F11` |
 
-⚠️ Important Notes & Troubleshooting
+## ⚠️ Important Notes & Troubleshooting
 * **Legal:** No game files are included. Use a disc image from a copy you own, and **do not share** the compiled program, as it contains translated game code.
 * **Compatibility Status:** *50 Cent: Bulletproof* is not yet on the upstream recompiler's official tested list, so crashes, black screens, or audio/visual glitches may occur. The US disc builds successfully on Windows; European (`PAL`) gameplay is unconfirmed.
 * **Regional Differences:** The European (`PAL`) disc runs at 50 Hz maximum; the **60 FPS** and **Widescreen** options apply to the US disc only.
@@ -58,7 +58,7 @@ Press **Controls...** in the launcher or **F1 -> Show keys** in-game to view and
 * **Weapon Wheel Tuning:** In `keys.ini`, raise `wheel_open` if a single scroll notch closes the inventory immediately, or raise `wheel_gap` if fast scrolling moves too quickly.
 * **Logs:** Use the **Logs** button in the launcher to find `build.log`, `build-errors.log`, or in-game logs located in `engine\games\<name>\logs`.
 
-📌 Project Information
+## 📌 Project Information
 
 | | |
 |---|---|
@@ -68,12 +68,12 @@ Press **Controls...** in the launcher or **F1 -> Show keys** in-game to view and
 | **Current Version** | 0.9.2 |
 | **Core Engine** | [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) (MIT) |
 
-🚀 Planned / Upcoming
+## 🚀 Planned / Upcoming
 * Easing fix after jumps.
 * Updated in-game controls list.
 * Integrated PC settings directly inside the in-game pause menu.
 
-📜 Version History
+## 📜 Version History
 * **0.9.2**: Added **Settings** button in the launcher (picture look, resolution, text/menus, mouse pointer, weapon wheel, mouse camera, save wording; condensed Controls and Optimize). Added `cursor = auto / show / hide` in `keys.ini`. Fixed walk keys scrolling the weapon wheel and shortened inventory close delay (`wheel_close` reduced from `700` to `450`). *(Requires Build)*
 * **0.9.1**: Fixed the game window icon so the custom icon replaces the default recompiler crab icon during builds.
 * **0.9**: Updated memory card prompts to reference PC save data (toggleable via `pc_text = off` in `keys.ini`). Kept cursor free in windowed mode and captured/hidden only in full screen (`F11`). *(Requires Build)*
@@ -88,7 +88,7 @@ Press **Controls...** in the launcher or **F1 -> Show keys** in-game to view and
 * **0.2**: Fixed output directory bug (`games\PUBLIC`) and added version number to the window title.
 * **0.1**: Initial release with `.iso` loading, building, launching, US 60 FPS patch, and basic mouse aiming.
 
-💜 Credits & Acknowledgements
+## 💜 Credits & Acknowledgements
 * Built on [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) by **exoteric33** (based on [ps2-web-recomp](https://github.com) by **Samir Nuri**, MIT License).
 * Widescreen patches sourced from the PCSX2 community.
 
