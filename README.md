@@ -3,6 +3,8 @@ A Windows launcher that recompiles your own copy of *50 Cent: Bulletproof* (Play
 
 Built on [ps2-native-recomp](https://github.com/exoteric33/ps2-native-recomp) (MIT), featuring 1:1 direct mouse camera controls, mouse wheel weapon cycling, widescreen support, and a 60 FPS mode.
 
+<img width="561" height="565" alt="bulletprooflauncher" src="https://github.com/user-attachments/assets/d07669c4-3f8f-4784-937f-f2009d5b2359" />
+
 ## 🖼️ About
 Bulletproof PC is a fan-made Windows launcher designed to make building and playing the PS2 version of *50 Cent: Bulletproof* natively on PC simple and accessible.
 
